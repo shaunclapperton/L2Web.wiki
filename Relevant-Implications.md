@@ -1,7 +1,7 @@
-Aesthetics.
+_**Aesthetics.**_
 The relevant implication of aesthetics means a set of principles that concern the appearance of the website. The aesthetics need to be good so that the viewer stays on the website and doesn’t want to leave. Also so they have a higher chance of returning to the website. I made sure to make my website basic and bold so that the important information about the apocalypse stands out to all viewers. I made the text black so it stands out over the bright orange background. I made the nav, section and footer slightly transparent so that the background and image of the apocalypse can still be seen without stopping the text from standing out. I made the nav and footer very thin in comparison to the section so that the section is the main focus and what draws the viewers attention which is important because that is where the important information is located.
 
-Accessibility
+_**Accessibility.**_
 The relevant implication of accessibility is important for my target audience. Proportion is used in my navigation to give the viewer an instant idea of how to operate the website and how to get to each page. Size is also used to improve the accessibility. When the user opens the website they are instantly greeted to access to all pages through just one click. This is using simplicity. I used a hover tag so the user knows that this button navigates you to another page just by hovering over the button. The title of each page in in bold on the nav so that the viewer has a good understanding of where the page is going to take them before they click
 
  
